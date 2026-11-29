@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft warm drop-shadow under coin -->
+    <path
+        android:pathData="M54,56.5m-27.5,0a27.5,27.5 0,1 1,55 0a27.5,27.5 0,1 1,-55 0"
+        android:fillColor="#2B7C2D12" />
+
+    <!-- Outer cream-gold coin ring -->
+    <path android:pathData="M54,54m-27,0a27,27 0,1 1,54 0a27,27 0,1 1,-54 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="28"
+                android:endX="76"
+                android:endY="80"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFFDF7" />
+                <item android:offset="0.6" android:color="#FFFFF3CC" />
+                <item android:offset="1.0" android:color="#FFFDE08D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner engraved coin rim -->
+    <path
+        android:pathData="M54,54m-21.5,0a21.5,21.5 0,1 1,43 0a21.5,21.5 0,1 1,-43 0"
+        android:fillColor="#00000000"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFE6A835" />
+
+    <!-- Subtle inner warm highlight disk -->
+    <path
+        android:pathData="M54,54m-19.5,0a19.5,19.5 0,1 1,39 0a19.5,19.5 0,1 1,-39 0"
+        android:fillColor="#40FFF8E1" />
+
+    <!-- Bold geometric ¥ emblem in warm espresso-amber -->
+    <path
+        android:pathData="M43.5,39.5 L54,52.5 L64.5,39.5"
+        android:fillColor="#00000000"
+        android:strokeWidth="4.4"
+        android:strokeColor="#FFB45309"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M54,52.5 L54,69.5"
+        android:fillColor="#00000000"
+        android:strokeWidth="4.4"
+        android:strokeColor="#FFB45309"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M44.5,55.5 L63.5,55.5"
+        android:fillColor="#00000000"
+        android:strokeWidth="3.6"
+        android:strokeColor="#FFD97706"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M44.5,62.5 L63.5,62.5"
+        android:fillColor="#00000000"
+        android:strokeWidth="3.6"
+        android:strokeColor="#FFD97706"
+        android:strokeLineCap="round" />
+
+    <!-- Four-point sparkle star in upper-right safe zone -->
+    <path
+        android:pathData="M75.5,27.5 L77.2,32.3 L82,34 L77.2,35.7 L75.5,40.5 L73.8,35.7 L69,34 L73.8,32.3 Z"
+        android:fillColor="#FFFFFDF7" />
+</vector>

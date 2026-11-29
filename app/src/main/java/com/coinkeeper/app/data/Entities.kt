@@ -12,7 +12,7 @@ data class ManagedApp(
     val blockOthers: Boolean = true,
     val withdrawThreshold: Double = 15.0,
     val welfareTabText: String = "领现金",
-    val accentColorHex: String = "#0D9488",
+    val accentColorHex: String = "#D97706",
     val iconCategory: String = "COIN"
 )
 

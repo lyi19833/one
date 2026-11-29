@@ -497,13 +497,13 @@ class FloatingCaptureService : AccessibilityService() {
             }
             private val normalBg = GradientDrawable().apply {
                 shape = GradientDrawable.OVAL
-                setColor(Color.parseColor("#D90D9488"))
-                setStroke(3, Color.parseColor("#80FFFFFF"))
+                setColor(Color.parseColor("#E6F59E0B"))
+                setStroke(3, Color.parseColor("#CCFFFDF5"))
             }
             private val mutedBg = GradientDrawable().apply {
                 shape = GradientDrawable.OVAL
-                setColor(Color.parseColor("#E6D97706"))
-                setStroke(3, Color.parseColor("#80FFFFFF"))
+                setColor(Color.parseColor("#E6DC2626"))
+                setStroke(3, Color.parseColor("#CCFFFDF5"))
             }
 
             override fun onDraw(canvas: Canvas) {
