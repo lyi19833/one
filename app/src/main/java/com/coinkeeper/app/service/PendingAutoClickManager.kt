@@ -9,7 +9,7 @@ object PendingAutoClickManager {
         if (tab.isBlank()) return
         targetPackage = pkg
         tabText = tab
-        expireAt = System.currentTimeMillis() + 12_000L // 12秒内有效
+        expireAt = System.currentTimeMillis() + 12_000L
     }
 
     fun consumeIfMatch(pkg: String): String? {

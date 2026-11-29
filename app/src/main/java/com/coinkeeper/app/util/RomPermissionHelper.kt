@@ -9,14 +9,31 @@ import android.net.Uri
 import android.os.Build
 import android.os.Process
 import android.provider.Settings
+import android.text.TextUtils
+import com.coinkeeper.app.service.CoinNotificationService
+import com.coinkeeper.app.service.FloatingCaptureService
 import java.util.Calendar
 
 object RomPermissionHelper {
+
+    fun isNotificationGranted(context: Context): Boolean {
+        val cn = ComponentName(context, CoinNotificationService::class.java)
+        val flat = Settings.Secure.getString(context.contentResolver, "enabled_notification_listeners")
+        return !TextUtils.isEmpty(flat) && flat.contains(cn.flattenToString())
+    }
 
     fun isUsageStatsGranted(context: Context): Boolean {
         val appOps = context.getSystemService(Context.APP_OPS_SERVICE) as AppOpsManager
         val mode = appOps.checkOpNoThrow(AppOpsManager.OPSTR_GET_USAGE_STATS, Process.myUid(), context.packageName)
         return mode == AppOpsManager.MODE_ALLOWED
+    }
+
+    fun isOverlayGranted(context: Context): Boolean = Settings.canDrawOverlays(context)
+
+    fun isAccessibilityGranted(context: Context): Boolean {
+        val expected = ComponentName(context, FloatingCaptureService::class.java).flattenToString()
+        val enabled = Settings.Secure.getString(context.contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES)
+        return !TextUtils.isEmpty(enabled) && enabled.contains(expected)
     }
 
     fun openNotificationSettings(context: Context) {

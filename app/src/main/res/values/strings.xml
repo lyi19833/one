@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">金币管家</string>
-    <string name="accessibility_desc">用于识别福利页自动弹出记账悬浮球、无感截屏记账，以及可选的签到自动点击底部标签。</string>
+    <string name="accessibility_desc">用于识别福利页自动弹出扫描悬浮球、无感截屏记账与提现识别，以及广告自动静音与静音图标学习。</string>
 </resources>
